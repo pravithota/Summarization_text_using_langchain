@@ -1,0 +1,13 @@
+tiktoken==0.11.0
+notebook==7.4.5
+langchain==1.0.3
+langchain-core>=0.3.72
+langchain-openai==1.0.1
+langchain-community==0.4.1
+wikipedia==1.4.0
+docx2txt==0.9
+pypdf==6.0.0
+groq>=0.31.0
+langchain-groq>=0.3.7
+langgraph>=0.6.3
+python-dotenv>=1.1.1
